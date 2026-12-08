@@ -33,7 +33,7 @@ env:
   # dace hashes iteration order into generated code: every process runs under one seed.
   PYTHONHASHSEED: "0"
   # Every pytest collects coverage; the `coverage` job renders the only report.
-  PYTEST_ADDOPTS: "--cov=hpcagent_bench --cov-append --cov-report="
+  PYTEST_ADDOPTS: "--cov=hpcagent_bench --cov-append --cov-report= --cov-context=test"
   # Per push and PR the corpus-wide sweeps cover the emit-coverage set and skip image builds; a dispatched run, all.
   HPCAGENT_BENCH_E2E_SUBSET: ${{ github.event_name == 'workflow_dispatch' && '0' || '1' }}
 
