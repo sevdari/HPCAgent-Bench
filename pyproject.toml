@@ -356,8 +356,6 @@ parallel = true
 relative_files = true
 concurrency = ["multiprocessing", "thread"]
 omit = ["hpcagent_bench/benchmarks/*"]
-# Measurement branch only: per-test contexts, to find tests whose coverage another test already holds.
-dynamic_context = "test_function"
 
 [tool.coverage.report]
 show_missing = true
